@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796291304158,
+      "tag": "0000_islamic_library",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796291327361,
+      "tag": "0001_quran_library",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796291766278,
+      "tag": "0002_quran_search",
+      "breakpoints": true
+    }
+  ]
+}
